@@ -8,8 +8,10 @@ website: <http://www.rencorner.com>
 Minecraft: mc.rencorner.com
 
 ##Commands: 
--  _/search <item>_       checks nearby (as defined in config file) chests and reports which ones have <item> inside
+-  _/search <item>_       checks nearby (as defined in config file) chests and reports which ones have <item> inside.
 -  _/chestsearchreload_    reloads configuration from file
+
+Item names must match the material name exactly, except you may use lower case. The list of available names can be found here: <https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html>.  You can specify variant types with the name, for example stone:5 or wood:3
 
 ##Permissions:
 -   no permission required for /search
