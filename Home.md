@@ -13,6 +13,12 @@ Minecraft: mc.rencorner.com
 
 Item names must match the material name exactly, except you may use lower case. The list of available names can be found here: <https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html>.  You can specify variant types with the name, for example stone:5 or wood:3
 
+You can search for an item with lore by adding lore="text of lore", for example:
+
+  /search wool:14 lore="Bob"
+
+will find your special red wool that is Bob
+
 ##Permissions:
 -   no permission required for /search
 -   chestsearch.admin required for /chestsearchreload
